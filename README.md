@@ -19,7 +19,7 @@ npm -v
 1. Atsisiųskite repozitoriją ir įeikite į projekto aplanką:
 
 ```bash
-git clone <REPOZITORIJOS_URL>
+git clone https://github.com/Pirtininkas/PazinkKauna
 cd kauno-tyrinetojas
 ```
 
